@@ -1,7 +1,6 @@
 **/node_modules/**
 
 .DS_Store
-.vscode/*
 !.vscode/launch.json
 !.vscode/extensions.json
 .idea
@@ -27,3 +26,5 @@ vite.config.js.timestamp-*
 .devcontainer/.env*
 *.tsbuildinfo
 *.tsbuildInfo
+config.bat
+node_modules
