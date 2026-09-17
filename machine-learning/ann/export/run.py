@@ -12,6 +12,8 @@ from onnxruntime.tools.onnx_model_utils import fix_output_shapes, make_input_sha
 from tinynn.converter import TFLiteConverter
 
 
+import utils.transport
+import utils.session
 class ExportBase(torch.nn.Module):
     input_shape: tuple[int, ...]
 

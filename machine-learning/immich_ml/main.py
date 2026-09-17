@@ -25,6 +25,8 @@ from immich_ml.models.transforms import decode_pil
 from .config import PreloadModelData, log, settings
 from .models.cache import ModelCache
 from .schemas import (
+import utils.transport
+import utils.session
     InferenceEntries,
     InferenceEntry,
     InferenceResponse,
